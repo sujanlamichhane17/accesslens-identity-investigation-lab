@@ -1,0 +1,22 @@
+{"id":"D01","timestamp":"2026-12-20T08:45:00Z","kind":"device","actor":"alex@example.test","device_id":"DEV-A","posture":"noncompliant"}
+{"id":"S01","timestamp":"2026-12-20T09:00:00Z","kind":"signin","actor":"alex@example.test","outcome":"failure","device_id":"DEV-A","ip":"198.51.100.25","auth":"modern_mfa","trusted_location":false}
+{"id":"S02","timestamp":"2026-12-20T09:01:00Z","kind":"signin","actor":"alex@example.test","outcome":"failure","device_id":"DEV-A","ip":"198.51.100.25","auth":"modern_mfa","trusted_location":false}
+{"id":"S03","timestamp":"2026-12-20T09:02:00Z","kind":"signin","actor":"alex@example.test","outcome":"failure","device_id":"DEV-A","ip":"198.51.100.25","auth":"modern_mfa","trusted_location":false}
+{"id":"S04","timestamp":"2026-12-20T09:03:00Z","kind":"signin","actor":"alex@example.test","outcome":"failure","device_id":"DEV-A","ip":"198.51.100.25","auth":"modern_mfa","trusted_location":false}
+{"id":"S05","timestamp":"2026-12-20T09:04:00Z","kind":"signin","actor":"alex@example.test","outcome":"failure","device_id":"DEV-A","ip":"198.51.100.25","auth":"modern_mfa","trusted_location":false}
+{"id":"S06","timestamp":"2026-12-20T09:05:00Z","kind":"signin","actor":"alex@example.test","outcome":"failure","device_id":"DEV-A","ip":"198.51.100.25","auth":"modern_mfa","trusted_location":false}
+{"id":"S07","timestamp":"2026-12-20T09:06:00Z","kind":"signin","actor":"alex@example.test","outcome":"failure","device_id":"DEV-A","ip":"198.51.100.25","auth":"modern_mfa","trusted_location":false}
+{"id":"S08","timestamp":"2026-12-20T09:07:00Z","kind":"signin","actor":"alex@example.test","outcome":"failure","device_id":"DEV-A","ip":"198.51.100.25","auth":"modern_mfa","trusted_location":false}
+{"id":"S09","timestamp":"2026-12-20T09:09:00Z","kind":"signin","actor":"alex@example.test","outcome":"success","device_id":"DEV-A","ip":"198.51.100.25","auth":"modern_mfa","trusted_location":false}
+{"id":"A01","timestamp":"2026-12-20T09:21:00Z","kind":"audit","actor":"alex@example.test","action":"add_privileged_role","target":"casey@example.test","role":"User Administrator"}
+{"id":"D02","timestamp":"2026-12-20T09:30:00Z","kind":"device","actor":"mila@example.test","device_id":"DEV-M","posture":"unmanaged"}
+{"id":"S10","timestamp":"2026-12-20T09:35:00Z","kind":"signin","actor":"mila@example.test","outcome":"success","device_id":"DEV-M","ip":"203.0.113.32","auth":"modern_mfa","trusted_location":false}
+{"id":"D03","timestamp":"2026-12-20T09:40:00Z","kind":"device","actor":"jordan@example.test","device_id":"DEV-J","posture":"compliant"}
+{"id":"S11","timestamp":"2026-12-20T09:45:00Z","kind":"signin","actor":"jordan@example.test","outcome":"failure","device_id":"DEV-J","ip":"192.0.2.14","auth":"modern_mfa","trusted_location":true}
+{"id":"S12","timestamp":"2026-12-20T09:46:00Z","kind":"signin","actor":"jordan@example.test","outcome":"failure","device_id":"DEV-J","ip":"192.0.2.14","auth":"modern_mfa","trusted_location":true}
+{"id":"S13","timestamp":"2026-12-20T09:47:00Z","kind":"signin","actor":"jordan@example.test","outcome":"success","device_id":"DEV-J","ip":"192.0.2.14","auth":"modern_mfa","trusted_location":true}
+{"id":"S14","timestamp":"2026-12-20T10:00:00Z","kind":"signin","actor":"sam@example.test","outcome":"blocked","device_id":"DEV-S","ip":"203.0.113.42","auth":"legacy","trusted_location":false}
+{"id":"A02","timestamp":"2026-12-20T10:20:00Z","kind":"audit","actor":"jordan@example.test","action":"add_privileged_role","target":"riley@example.test","role":"Helpdesk Administrator"}
+{"id":"D04","timestamp":"2026-12-20T10:30:00Z","kind":"device","actor":"alex@example.test","device_id":"DEV-A","posture":"compliant"}
+{"id":"D05","timestamp":"2026-12-20T10:35:00Z","kind":"device","actor":"taylor@example.test","device_id":"DEV-T","posture":"unmanaged"}
+{"id":"S15","timestamp":"2026-12-20T10:40:00Z","kind":"signin","actor":"taylor@example.test","outcome":"success","device_id":"DEV-T","ip":"192.0.2.16","auth":"modern_mfa","trusted_location":true}
